@@ -1,4 +1,3 @@
-# Quest Graph Extensibility
 **a/k/a how to make new kinds of things available in editor**
 
 Unity's graph editor functionality is not fun to write code for. Fortunately,
@@ -126,7 +125,7 @@ public class BeAwesomeQuestNodeSO : QSNodeSO
 ```
 
 ```diff
-    public static class QS
+    public static partial class QS
     {
         public static readonly List<(string, Type)> NodeTypes = new List<(string, Type)>()  {
             ("Quest/Super Amazing Quest Type", typeof(DeleteThisQSExampleQuestNodeSO)),
