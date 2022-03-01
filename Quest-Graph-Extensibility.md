@@ -63,8 +63,6 @@ exciting new scriptable object! Add a new item to the `NodeTypes` list of
     public static partial class QS
     {
         public static readonly List<(string, Type)> NodeTypes = new List<(string, Type)>()  {
-            ("Quest/Super Amazing Quest Type", typeof(DeleteThisQSExampleQuestNodeSO)),
-            ("Action/Awesome Quest Helper Action", typeof (DeleteThisQSExampleActionNodeSO)),
             ("Utility/Start", typeof (QSStartNodeSO)),
             ("Utility/And", typeof (QSAndNodeSO)),
             ("Utility/Or", typeof (QSOrNodeSO)),
@@ -128,9 +126,7 @@ public class BeAwesomeQuestNodeSO : QSNodeSO
     public static partial class QS
     {
         public static readonly List<(string, Type)> NodeTypes = new List<(string, Type)>()  {
-            ("Quest/Super Amazing Quest Type", typeof(DeleteThisQSExampleQuestNodeSO)),
 ++          ("Quest/Be Awesome Quest", typeof(BeAwesomeQuestNodeSO)),
-            ("Action/Awesome Quest Helper Action", typeof (DeleteThisQSExampleActionNodeSO)),
             ("Utility/Start", typeof (QSStartNodeSO)),
             ("Utility/And", typeof (QSAndNodeSO)),
             ("Utility/Or", typeof (QSOrNodeSO)),
